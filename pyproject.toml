@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fmgepyt"
+version = "0.1.0"
+description = "Open-source Python toolkit for validating, converting, and auditing FMGE/NEET-PG medical question banks against NBEMS subject blueprints."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Rishikesh Vighne" }
+]
+keywords = ["fmge", "medical-education", "qbank", "nbems", "neet-pg", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education",
+]
+
+[project.scripts]
+fmgepyt = "fmgepyt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
