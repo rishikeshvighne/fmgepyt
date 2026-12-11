@@ -1,0 +1,30 @@
+[
+  {
+    "id": "FMGE-0001",
+    "subject": "Anatomy",
+    "question": "A 32-year-old man presents with winging of the right scapula after axillary lymph node dissection. Which nerve is most likely injured?",
+    "options": [
+      "Thoracodorsal nerve",
+      "Long thoracic nerve",
+      "Axillary nerve",
+      "Suprascapular nerve"
+    ],
+    "correct_index": 1,
+    "explanation": "The long thoracic nerve (C5-C7) innervates the serratus anterior; injury leads to medial winging of the scapula.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "FMGE-0002",
+    "subject": "PSM",
+    "question": "Which statistical test is most appropriate for comparing mean systolic blood pressure across three independent treatment groups?",
+    "options": [
+      "Paired t-test",
+      "Chi-square test",
+      "One-way ANOVA",
+      "McNemar test"
+    ],
+    "correct_index": 2,
+    "explanation": "One-way ANOVA compares means across three or more independent groups with a continuous outcome variable.",
+    "difficulty": "moderate"
+  }
+]
